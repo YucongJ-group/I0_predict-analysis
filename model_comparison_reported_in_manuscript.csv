@@ -1,8 +1,0 @@
-﻿Model,RMSE,MAE,R2,Note
-Dummy,0.227,0.189,,RMSE/MAE visible in Fig. S1; Dummy R² should be reconciled before upload.
-Linear,0.0635,0.0492,0.914,Reported in main text.
-Ridge,0.0758,0.0562,0.877,Reported in main text.
-PLS,0.0944,0.0716,0.809,Reported in main text / SI.
-SVR,0.1277,0.0997,0.651,Reported in main text / SI.
-RF,0.1227,0.0912,0.678,Reported in main text / SI.
-XGB,0.1247,0.0921,0.667,Reported in main text / SI; small version-dependent differences can occur.
